@@ -1,9 +1,11 @@
 FROM node:24-alpine
 
+RUN apk add --no-cache git
+
 WORKDIR /app
 
 COPY package*.json ./
-RUN npm ci --only=production
+RUN npm ci --only=production --no-optional || npm install --only=production --no-optional
 
 COPY . .
 
