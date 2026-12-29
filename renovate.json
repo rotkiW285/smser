@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "schedule:weekly"],
+  "rangeStrategy": "bump",
+  "packageRules": [
+    {
+      "matchDepNames": ["node"],
+      "groupName": "node"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "matchDepTypes": ["action"],
+      "groupName": "github actions"
+    }
+  ]
+}

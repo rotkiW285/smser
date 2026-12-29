@@ -1,5 +1,7 @@
 FROM node:26-alpine
 
+ENV NODE_ENV=production
+
 RUN apk add --no-cache git
 
 WORKDIR /app
